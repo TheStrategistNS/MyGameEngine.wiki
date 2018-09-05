@@ -61,4 +61,5 @@ public class Example{
 }
 ```
 Go ahead and run it, and it is still a black screen. It has changed shape however, and the screen is now 600 x 600.
+
 *to be continued*

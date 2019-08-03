@@ -4,4 +4,4 @@ The tutorial project source code can be found [here](https://drive.google.com/op
    
 All tutorials, as of the time of writing this, are using MyGameEngine v0.2
 ### Basics
-* Getting Started
+* [Getting Started](https://github.com/TheStrategistNS/MyGameEngine/wiki/Getting-Started)
